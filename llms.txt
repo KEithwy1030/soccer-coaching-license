@@ -14,4 +14,5 @@
 
 ## Pages
 - [Pathway guide and license finder](https://soccer-coaching-license.vercel.app/)
+- [USSF D License cost](https://soccer-coaching-license.vercel.app/ussf-d-license-cost.html): published host fees about $300-$550 (Ohio $400, Connecticut $475-$550, NY State West $375), roughly $495-$745 total from zero including prerequisite Grassroots courses.
 - [Privacy](https://soccer-coaching-license.vercel.app/privacy.html)
