@@ -13,5 +13,5 @@
 - U.S. Soccer publishes no single national price list; host organizations set fees. Register via learning.ussoccer.com.
 
 ## Pages
-- [Pathway guide and license finder](__SITE_URL__/)
-- [Privacy](__SITE_URL__/privacy.html)
+- [Pathway guide and license finder](https://soccer-coaching-license.vercel.app/)
+- [Privacy](https://soccer-coaching-license.vercel.app/privacy.html)
