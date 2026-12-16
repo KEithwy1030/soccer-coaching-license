@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://soccer-coaching-license.vercel.app/sitemap.xml
+Sitemap: https://soccer-coaching-license-two.vercel.app/sitemap.xml
