@@ -15,6 +15,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/assets/favicon-180.png">
+<meta name="google-site-verification" content="_TzJS8R0X5cdqI3E9GhXv39p3ehD7FemOH0FxWCYoy4">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"US Soccer Coaching License Pathway Guide","url":"https://soccer-coaching-license-two.vercel.app/","applicationCategory":"EducationalApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Find your next US Soccer coaching license: Grassroots, D, C, B, A and Pro requirements, course length and published fees."}
 </script>
@@ -29,276 +30,306 @@ gtag('js', new Date());
 gtag('config', 'G-00WL6ZTP18');
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700;8..60,900&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--pitch:#14532d;--deep:#0c3a1f;--chalk:#f7f5ee;--amber:#f59e0b;--ink:#1a2b1f;--muted:#4b5d50;--line:#d8e2d4;--card:#ffffff}
-*{box-sizing:border-box}
-body{margin:0;background:var(--chalk);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
-h1,h2,h3,.wordmark{font-family:Archivo,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.3px}
-a{color:#166534}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header{background:var(--deep);color:var(--chalk);padding:20px 0 0}
-.brand{display:flex;align-items:center;gap:12px}
-.wordmark{font-size:24px;font-weight:800}
-.wordmark span{color:var(--amber)}
-.tag{font-size:13px;color:#b9d2bd;margin-top:2px}
-.hero{padding:36px 0 44px;position:relative}
-.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.08;margin:0 0 16px;max-width:820px}
-.hero .answer{font-size:18px;color:#dceadd;max-width:760px;margin:0 0 26px}
-.hero .answer strong{color:#fff}
-.ladder{display:flex;flex-wrap:wrap;gap:0;align-items:center;margin:6px 0 4px}
-.rung{background:transparent;border:2px solid rgba(247,245,238,.55);color:var(--chalk);border-radius:999px;padding:7px 16px;font-family:Archivo,sans-serif;font-weight:700;font-size:15px}
-.rung.hot{border-color:var(--amber);color:var(--amber)}
-.arrow{color:rgba(247,245,238,.6);padding:0 8px;font-weight:700}
-main{padding:34px 0 10px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;margin:0 0 26px;box-shadow:0 2px 10px rgba(12,58,31,.06)}
-.card h2{margin:0 0 6px;font-size:26px}
-.card .sub{color:var(--muted);margin:0 0 18px}
-.q{margin:0 0 18px}
-.q p{font-family:Archivo,sans-serif;font-weight:700;margin:0 0 10px}
-.opts{display:flex;flex-wrap:wrap;gap:10px}
-.opt{border:2px solid var(--line);background:var(--chalk);border-radius:999px;padding:9px 18px;font-size:15px;cursor:pointer;font-family:inherit}
-.opt:hover{border-color:var(--pitch)}
-.opt.sel{background:var(--pitch);border-color:var(--pitch);color:#fff;font-weight:700}
-#result{display:none;border:2px solid var(--amber);border-radius:14px;padding:20px;background:#fffaf0;margin-top:6px}
-#result h3{margin:0 0 8px;font-size:21px}
-#result .meta{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
-.chip{background:var(--pitch);color:#fff;border-radius:8px;padding:5px 12px;font-size:14px;font-weight:700}
-.chip.alt{background:#e7efe4;color:var(--ink)}
-.cta{display:inline-block;background:var(--amber);color:#231600;font-weight:800;border-radius:10px;padding:11px 22px;text-decoration:none;font-family:Archivo,sans-serif}
-table{width:100%;border-collapse:collapse;font-size:15px}
-th{text-align:left;font-family:Archivo,sans-serif;background:var(--pitch);color:#fff;padding:11px 12px}
-td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
-tr:nth-child(even) td{background:#f2f6ef}
-td .lvl{font-family:Archivo,sans-serif;font-weight:800;white-space:nowrap}
-.fee{font-weight:700;white-space:nowrap}
-.note{background:#fffaf0;border:1.5px solid var(--amber);border-radius:14px;padding:18px 20px;margin:0 0 26px}
-.note h3{margin:0 0 6px}
-.faq h3{margin:20px 0 4px;font-size:18px}
-.faq p{margin:0;color:#33473a}
-.src{font-size:13.5px;color:var(--muted)}
-footer{background:var(--deep);color:#cfe0d1;padding:30px 0 40px;margin-top:34px;font-size:14.5px}
-footer a{color:var(--chalk)}
-.sisters{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0}
-@media(max-width:720px){table{font-size:13.5px}th,td{padding:9px 8px}.fee{white-space:normal}}
+:root{--red:#8a1420;--red2:#6d0f19;--ink:#16130f;--muted:#5d574e;--line:#e3ded4;--wash:#faf7f1}
+*{box-sizing:border-box;margin:0}
+body{background:#fff;color:var(--ink);font-family:"Source Sans 3",-apple-system,sans-serif;font-size:17.5px;line-height:1.55}
+h1,h2,h3,.serif{font-family:"Source Serif 4",Georgia,serif}
+a{color:var(--red)}
+.col{max-width:860px;margin:0 auto;padding:0 22px}
+header{border-top:6px solid var(--red);border-bottom:1px solid var(--ink)}
+.mast{display:flex;align-items:baseline;gap:16px;padding:18px 0 14px}
+.wordmark{font-family:"Source Serif 4",serif;font-weight:900;font-size:27px;letter-spacing:-.01em}
+.wordmark span{color:var(--red)}
+.mast .tag{color:var(--muted);font-size:15px}
+.mast nav{margin-left:auto;display:flex;gap:18px;font-weight:600;font-size:15.5px}
+.mast nav a{color:var(--ink);text-decoration:none}
+.hero{padding:22px 0 6px}
+.kicker{color:var(--red);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(32px,4.6vw,43px);line-height:1.06;font-weight:900;letter-spacing:-.015em;margin:12px 0 14px}
+.lede{font-size:18.5px;color:#332e26;max-width:38em}
+.lede b{color:var(--red2)}
+/* finder */
+.finder{border:1.5px solid var(--ink);margin:16px 0 0;padding:18px 22px;background:#fff}
+.finder-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:start}
+.finder .result{position:sticky;top:18px;margin-top:0}
+.finder h2{font-size:24px;margin-bottom:0;display:inline}
+.finder .sub{color:var(--muted);font-size:15px;margin:2px 0 14px}
+.q{margin-bottom:13px}
+.q p{font-weight:700;margin-bottom:8px}
+.q p .no{color:var(--red);font-family:"Source Serif 4",serif}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{border:1.5px solid #b9b2a4;background:#fff;border-radius:999px;padding:7px 14px;font-size:15px;cursor:pointer;font-family:inherit;color:var(--ink)}
+.opt.sel{background:var(--ink);color:#fff;border-color:var(--ink)}
+.opt:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.result{border-left:6px solid var(--red);background:var(--wash);padding:18px 20px;margin-top:6px}
+.result .rk{font-size:12.5px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--red)}
+.result h3{font-size:26px;line-height:1.15;margin:4px 0 8px}
+.result p{color:#332e26;font-size:16px}
+.meta{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin:14px 0}
+.chip{border:1.5px solid var(--ink);border-radius:6px;padding:5px 12px;font-weight:600;font-size:15px;background:#fff}
+.chip.alt{border-color:var(--red);color:var(--red2)}
+.cta{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:4px}
+.sharebtn{display:block;margin-top:10px;background:#fff;border:1.5px solid var(--ink);border-radius:4px;padding:11px 18px;font-weight:700;cursor:pointer;font-family:inherit;font-size:16px}
+section{margin:44px 0}
+h2.sec{font-size:31px;font-weight:900;border-bottom:2.5px solid var(--ink);padding-bottom:8px;margin-bottom:6px}
+.sub{color:var(--muted);margin-bottom:18px}
+/* license ladder with fee bars */
+.rung{display:grid;grid-template-columns:44px 1fr;gap:0 16px;padding:16px 14px;border-bottom:1px solid var(--line);position:relative}
+.rung .step{font-family:"Source Serif 4",serif;font-weight:900;font-size:22px;color:#c9c2b2;text-align:center;border:2px solid var(--line);border-radius:50%;width:42px;height:42px;line-height:38px;background:#fff}
+.rung.next{background:var(--wash);box-shadow:inset 4px 0 0 var(--red)}
+.rung.next .step{color:#fff;background:var(--red);border-color:var(--red)}
+.rung .next-tag{display:none;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.rung.next .next-tag{display:inline}
+.rung h3{font-size:21px;display:inline}
+.rung .fee{float:right;font-family:"Source Serif 4",serif;font-weight:700;font-size:19px;color:var(--red2);text-align:right}
+.feebar{height:9px;background:#efe9dd;margin:9px 0 8px;clear:both}
+.feebar i{display:block;height:100%;background:var(--red)}
+.rung p{color:#45403a;font-size:16px}
+.rung p b{color:var(--ink)}
+/* 2027 timeline */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:8px}
+.tl{border-top:3px solid var(--ink);padding:12px 14px 0 0;position:relative}
+.tl:before{content:"";position:absolute;top:-8px;left:0;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--ink)}
+.tl.hot{border-top-color:var(--red)}
+.tl.hot:before{border-color:var(--red);background:var(--red)}
+.tl .when{font-family:"Source Serif 4",serif;font-weight:900;font-size:19px}
+.tl.hot .when{color:var(--red2)}
+.tl p{font-size:15.5px;color:#45403a;margin-top:3px;padding-right:8px}
+.callout{border:1.5px solid var(--red);background:#fdf3f3;padding:18px 20px;margin-top:22px}
+.callout b{color:var(--red2)}
+details{border-bottom:1px solid var(--line);padding:15px 2px}
+summary{font-family:"Source Serif 4",serif;font-weight:700;font-size:19px;cursor:pointer}
+details p{margin-top:9px;color:#332e26}
+.sources{font-size:15px;color:var(--muted)}
+footer{border-top:2.5px solid var(--ink);margin-top:48px;padding:24px 0 30px;color:var(--muted);font-size:15px}
+footer a{color:var(--ink)}
+footer .tools{line-height:2.05}
+.stickybar{display:none;position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2.5px solid var(--red);align-items:center;gap:14px;padding:9px 18px calc(9px + env(safe-area-inset-bottom));z-index:50}
+.stickybar .n{font-family:"Source Serif 4",serif;font-weight:900;font-size:19px;line-height:1.1}
+.stickybar .c{font-size:13.5px;color:var(--muted)}
+.stickybar button{margin-left:auto;background:var(--red);color:#fff;border:0;border-radius:4px;padding:10px 16px;font-weight:700;cursor:pointer;font-family:inherit;flex:none}
+@media(max-width:680px){
+ .hero{padding-top:14px}
+ .lede{font-size:17px}
+ .finder{padding:15px 16px}
+ body{padding-bottom:66px}
+ .stickybar{display:flex}
+ .finder-grid{grid-template-columns:1fr}
+ .finder .result{position:static}
+ .mast nav,.mast .tag{display:none}
+ .timeline{grid-template-columns:1fr 1fr;gap:22px 10px}
+ .rung .fee{float:none;display:block;text-align:left;margin-top:2px}
+ .finder{padding:18px 16px}
+
+}
 </style>
-<meta name="google-site-verification" content="_TzJS8R0X5cdqI3E9GhXv39p3ehD7FemOH0FxWCYoy4" />
 </head>
 <body>
-<header>
-<div class="wrap">
-<div class="brand">
-<svg width="44" height="44" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#14532d"/><line x1="50" y1="8" x2="50" y2="92" stroke="#f7f5ee" stroke-width="6"/><circle cx="50" cy="50" r="27" fill="none" stroke="#f7f5ee" stroke-width="6"/><circle cx="50" cy="50" r="8" fill="#f59e0b"/></svg>
-<div>
-<div class="wordmark">License<span>Pathway</span></div>
-<div class="tag">US soccer coaching licenses, drawn on one tactics board</div>
-</div>
-</div>
-<div class="hero">
-<h1>US Soccer Coaching License Pathway, Grassroots to Pro</h1>
-<p class="answer"><strong>Start free:</strong> the 20-minute online <strong>Introduction to Grassroots Coaching</strong> is the gateway to every U.S. Soccer license. From there the ladder runs Grassroots courses ($25 online), the <strong>D License</strong> (published fees about <strong>$300–$550</strong>), <strong>C</strong> (about $1,300–$1,950), then the application-only B, A and Pro licenses. Answer three questions below and we will draw your next step.</p>
-<div class="ladder" aria-label="License ladder">
-<span class="rung hot">Intro · free</span><span class="arrow">→</span>
-<span class="rung">Grassroots</span><span class="arrow">→</span>
-<span class="rung">D</span><span class="arrow">→</span>
-<span class="rung">C</span><span class="arrow">→</span>
-<span class="rung">B</span><span class="arrow">→</span>
-<span class="rung">A-Youth / A-Senior</span><span class="arrow">→</span>
-<span class="rung">Pro</span>
-</div>
-</div>
-</div>
-</header>
+<header><div class="col mast">
+  <div class="wordmark">License<span>Pathway</span></div>
+  <div class="tag">A youth-coaching handbook, Grassroots to Pro</div>
+  <nav><a href="#finder">Finder</a><a href="#ladder">Ladder</a><a href="#faq">Questions</a></nav>
+</div></header>
 
-<main>
-<div class="wrap">
+<div class="col hero">
+  <div class="kicker">U.S. Soccer coaching licenses · Independent guide</div>
+  <h1>Your next US soccer coaching license, in three taps</h1>
+  <p class="lede">Start with the free <b>20-minute Introduction</b>, then Grassroots ($25 online), D (~$300–$550), C (~$1,300–$1,950), B, A, Pro. Three taps to your next step:</p>
 
-<section class="card" id="finder">
-<h2>Find your next license</h2>
-<p class="sub">Three taps. Based on the official U.S. Soccer pathway prerequisites.</p>
-<div class="q" data-q="have">
-<p>1 · What do you hold today?</p>
-<div class="opts">
-<button class="opt" data-v="none">Nothing yet</button>
-<button class="opt" data-v="intro">Intro module only</button>
-<button class="opt" data-v="grass">Some Grassroots courses</button>
-<button class="opt" data-v="d">D License</button>
-<button class="opt" data-v="c">C License</button>
-<button class="opt" data-v="b">B License or higher</button>
-</div>
-</div>
-<div class="q" data-q="team">
-<p>2 · Who do you coach (or want to coach)?</p>
-<div class="opts">
-<button class="opt" data-v="u8">U6–U8 · 4v4</button>
-<button class="opt" data-v="u12">U9–U12 · 7v7 / 9v9</button>
-<button class="opt" data-v="u13">U13+ · 11v11 competitive</button>
-<button class="opt" data-v="academy">Academy / elite youth</button>
-<button class="opt" data-v="senior">College / senior / pro</button>
-</div>
-</div>
-<div class="q" data-q="goal">
-<p>3 · What is the goal?</p>
-<div class="opts">
-<button class="opt" data-v="volunteer">Coach my kid's team well</button>
-<button class="opt" data-v="club">Get hired by a club</button>
-<button class="opt" data-v="elite">Elite youth / academy career</button>
-<button class="opt" data-v="pro">Professional coaching</button>
-</div>
-</div>
-<div id="result" role="status"></div>
-</section>
-
-<div class="note">
-<h3>⚠ The entry pathway changes on January 1, 2027</h3>
-<p>U.S. Soccer is replacing the Grassroots courses (4v4 / 7v7 / 9v9 / 11v11) with three age-banded <strong>Player Development Courses</strong> — U6/U8, U10/U12 and U14/U16, each about 4 hours (online module + in-person session) — followed by a restructured D Course. Eligibility you earn under today's rules stays recognized through <strong>December 31, 2031</strong>, so courses finished now still count. Source: <a href="https://help.ussoccer.com/s/article/Player-Development-and-D-Course" rel="noopener">U.S. Soccer Help Center</a>.</p>
+  <div class="finder" id="finder">
+    <h2>Find your next license</h2>
+    <p class="sub">Example pre-filled — change any answer, the result updates instantly.</p>
+    <div class="finder-grid"><div class="finder-qs">
+    <div class="q" data-q="have">
+      <p><span class="no">1 ·</span> What do you hold today?</p>
+      <div class="opts">
+        <button type="button" class="opt" data-v="none">Nothing yet</button>
+        <button type="button" class="opt sel" data-v="intro">Intro module only</button>
+        <button type="button" class="opt" data-v="grass">Some Grassroots courses</button>
+        <button type="button" class="opt" data-v="d">D License</button>
+        <button type="button" class="opt" data-v="c">C License</button>
+        <button type="button" class="opt" data-v="b">B License or higher</button>
+      </div>
+    </div>
+    <div class="q" data-q="team">
+      <p><span class="no">2 ·</span> Who do you coach (or want to coach)?</p>
+      <div class="opts">
+        <button type="button" class="opt" data-v="u8">U6–U8 · 4v4</button>
+        <button type="button" class="opt sel" data-v="u12">U9–U12 · 7v7 / 9v9</button>
+        <button type="button" class="opt" data-v="u13">U13+ · 11v11 competitive</button>
+        <button type="button" class="opt" data-v="academy">Academy / elite youth</button>
+        <button type="button" class="opt" data-v="senior">College / senior / pro</button>
+      </div>
+    </div>
+    <div class="q" data-q="goal">
+      <p><span class="no">3 ·</span> What is the goal?</p>
+      <div class="opts">
+        <button type="button" class="opt" data-v="volunteer">Coach my kid's team well</button>
+        <button type="button" class="opt sel" data-v="club">Get hired by a club</button>
+        <button type="button" class="opt" data-v="elite">Elite youth / academy career</button>
+        <button type="button" class="opt" data-v="pro">Professional coaching</button>
+      </div>
+    </div>
+    </div><div class="result" id="result" aria-live="polite"></div></div>
+  </div>
 </div>
 
-<section class="card">
-<h2>Every level: requirements, time and published fees</h2>
-<p class="sub">U.S. Soccer does not publish one national price list — state associations and member organizations host courses and set fees, so treat every number below as a published range, not a quote. Always confirm on the course listing in the <a href="https://learning.ussoccer.com" rel="noopener">U.S. Soccer Learning Center</a>.</p>
-<table>
-<thead><tr><th>Level</th><th>Prerequisites</th><th>Format &amp; length</th><th>Published fees</th><th>Who it is for</th></tr></thead>
-<tbody>
-<tr>
-<td><span class="lvl">Introduction to Grassroots Coaching</span></td>
-<td>None. Create a Learning Center account.</td>
-<td>Online module, about 20 minutes</td>
-<td class="fee">Free</td>
-<td>Every new coach. Required before any Grassroots course. <a href="https://www.ussoccer.com/coaching" rel="noopener">U.S. Soccer Coaching</a></td>
-</tr>
-<tr>
-<td><span class="lvl">Grassroots 4v4 / 7v7 / 9v9 / 11v11</span></td>
-<td>Introduction module. Minimum age 16.</td>
-<td>Online 2 hours, or in person 4 hours (2h classroom + 2h on the field), per format. Take them in any order.</td>
-<td class="fee">$25 online; in person about $25–$115 by host (Ohio $75–$85, Connecticut $85 in 2026)</td>
-<td>Recreational and early travel coaches. 4v4 ≈ U6–U8, 7v7 ≈ U9–U10, 9v9 ≈ U11–U12, 11v11 ≈ U13+.</td>
-</tr>
-<tr>
-<td><span class="lvl">D License</span></td>
-<td>Introduction + two in-person Grassroots courses in different formats + one online Grassroots course. Old E/F License holders have alternative routes. Minimum age 16 or 18 depending on host.</td>
-<td>About 9 weeks: online modules, weekly virtual meetings, two in-person weekends, final assessment (48+ hours total)</td>
-<td class="fee">About $300–$550 (Ohio $400, Connecticut $475–$550, NY State West $375) — <a href="/ussf-d-license-cost.html">D License cost in detail</a></td>
-<td>The first national license. Competitive youth coaching; required by some state associations for travel and State Cup teams. <a href="https://help.ussoccer.com/s/article/How-do-I-obtain-my-D-license-in-the-Grassroots-Coaching-Pathway" rel="noopener">Official D prerequisites</a></td>
-</tr>
-<tr>
-<td><span class="lvl">C License</span></td>
-<td>D License held at least 6 months, age 18+, access to an 11v11 team (U13+) for the whole course</td>
-<td>About 4 months: online learning, virtual meetings, assignments and a 4-day in-person meeting</td>
-<td class="fee">About $1,300–$1,950 (Ohio $1,300, Kansas $1,350, NY State West $1,500, Cal South $1,695–$1,950)</td>
-<td>The working floor for head coaches in most elite youth leagues.</td>
-</tr>
-<tr>
-<td><span class="lvl">B License</span></td>
-<td>C License held at least 12 months, 3+ years of coaching experience, coaching a team that trains at least 3× per week. Application-based.</td>
-<td>About 6 months, including two 4-day in-person meetings</td>
-<td class="fee">Published 2026 example: $2,875 (Connecticut, hosted by US Club Soccer; travel and lodging extra)</td>
-<td>Academy head coaches and directors of coaching, U13+ performance environments.</td>
-</tr>
-<tr>
-<td><span class="lvl">A-Youth / A-Senior License</span></td>
-<td>B License held at least 1 year, currently coaching, access to an appropriate team. Application-based.</td>
-<td>A-Youth: 3 in-person meetings across about 10 months. A-Senior: 2 in-person meetings across about 11 months</td>
-<td class="fee">Set by U.S. Soccer per course — check the Learning Center listing</td>
-<td>Elite youth (A-Youth) or senior, college and professional environments (A-Senior).</td>
-</tr>
-<tr>
-<td><span class="lvl">Pro License</span></td>
-<td>A License held at least 1 year and a professional coaching role. Application or invitation only.</td>
-<td>About 12 months</td>
-<td class="fee">Set by U.S. Soccer per course — check the Learning Center listing</td>
-<td>The top of the ladder: professional head coaches.</td>
-</tr>
-</tbody>
-</table>
-<p class="src">Pathway structure and prerequisites: <a href="https://www.ussoccer.com/coaching" rel="noopener">ussoccer.com/coaching</a> and the <a href="https://help.ussoccer.com/s/article/How-do-I-obtain-my-D-license-in-the-Grassroots-Coaching-Pathway" rel="noopener">U.S. Soccer Help Center</a>. Fees are published host fees from state associations and member organizations (2024–2026 listings named in the table); your state will differ. Anyone coaching minors also needs SafeSport training and a background check through their organization.</p>
-</section>
+<main class="col">
+  <section id="ladder">
+    <h2 class="sec">The ladder: time and published fees</h2>
+    <p class="sub">No national price list exists — state associations host courses and set fees. Published ranges, not quotes; confirm on the <a href="https://learning.ussoccer.com" rel="noopener">Learning Center</a> listing.</p>
 
-<section class="card">
-<h2>Budgeting for the D License?</h2>
-<p class="sub">The course itself runs about $300–$550 in published host fees, and roughly $495–$745 in total from zero once the prerequisite Grassroots courses are included. We broke down the named host fees and the full bill on one page.</p>
-<p><a class="cta" href="/ussf-d-license-cost.html">USSF D License cost breakdown →</a></p>
-</section>
+    <div class="rung" data-rung="intro">
+      <div class="step">0</div>
+      <div><span class="next-tag">Your next step · </span><h3>Introduction to Grassroots Coaching</h3><span class="fee">Free</span>
+      <div class="feebar"><i style="width:1%"></i></div>
+      <p><b>Online, ~20 minutes.</b> No prerequisites. Required before any Grassroots course.</p></div>
+    </div>
+    <div class="rung" data-rung="grass">
+      <div class="step">1</div>
+      <div><span class="next-tag">Your next step · </span><h3>Grassroots 4v4 / 7v7 / 9v9 / 11v11</h3><span class="fee">$25 online · ~$25–$115 in person</span>
+      <div class="feebar"><i style="width:4%"></i></div>
+      <p><b>2 hours online or 4 in person</b> per format, any order, age 16+. 4v4 ≈ U6–U8 · 7v7 ≈ U9–U10 · 9v9 ≈ U11–U12 · 11v11 ≈ U13+.</p></div>
+    </div>
+    <div class="rung" data-rung="d">
+      <div class="step">2</div>
+      <div><span class="next-tag">Your next step · </span><h3>D License</h3><span class="fee">~$300–$550</span>
+      <div class="feebar"><i style="width:19%"></i></div>
+      <p><b>About 9 weeks</b> (48+ hours), two in-person weekends. Needs Introduction + two in-person Grassroots formats + one online course. First national license. <a href="/ussf-d-license-cost.html">D cost detail</a> · <a href="https://help.ussoccer.com/s/article/How-do-I-obtain-my-D-license-in-the-Grassroots-Coaching-Pathway" rel="noopener">Official prerequisites</a></p></div>
+    </div>
+    <div class="rung" data-rung="c">
+      <div class="step">3</div>
+      <div><span class="next-tag">Your next step · </span><h3>C License</h3><span class="fee">~$1,300–$1,950</span>
+      <div class="feebar"><i style="width:68%"></i></div>
+      <p><b>About 4 months</b>, 4-day in-person meeting. D held 6+ months, 18+, an 11v11 team throughout. Usual floor for elite youth head coaches.</p></div>
+    </div>
+    <div class="rung" data-rung="b">
+      <div class="step">4</div>
+      <div><span class="next-tag">Your next step · </span><h3>B License</h3><span class="fee">$2,875 published example</span>
+      <div class="feebar"><i style="width:100%"></i></div>
+      <p><b>About 6 months</b>, application-based. C held 12+ months, 3+ years coaching, team training 3× weekly. Academy heads and directors; travel extra.</p></div>
+    </div>
+    <div class="rung" data-rung="a">
+      <div class="step">5</div>
+      <div><span class="next-tag">Your next step · </span><h3>A-Youth / A-Senior, then Pro</h3><span class="fee">Set per course</span>
+      <div class="feebar"><i style="width:100%;opacity:.35"></i></div>
+      <p><b>A-Youth ≈ 10 months · A-Senior ≈ 11 · Pro ≈ 12</b> — application-based, each needing the license below held a year plus a suitable team or pro role.</p></div>
+    </div>
+    <p class="sources" style="margin-top:16px">Sources: <a href="https://www.ussoccer.com/coaching" rel="noopener">ussoccer.com/coaching</a>, U.S. Soccer Help Center, named host fees 2024–2026. Coaching minors also needs SafeSport and a background check.</p>
+  </section>
 
-<section class="card faq">
-<h2>Common questions</h2>
-<h3>How long does it take to reach the D License from zero?</h3>
-<p>The entry route is short: the 20-minute free Introduction, two 4-hour in-person Grassroots courses and one 2-hour online course — a little over 10 hours of coursework, roughly $195 at typical 2026 fees (two $85 in-person + one $25 online) — then the 9-week D course itself. Scheduling is the slow part: in-person courses run on local calendars, so most coaches spread this over a season.</p>
-<h3>Do I need a license to coach my kid's recreational team?</h3>
-<p>U.S. Soccer itself does not require one for rec soccer, but your club or state association often does — commonly the Introduction module plus the Grassroots course for your age group, plus SafeSport and a background check. Ask your club registrar before paying for anything beyond that.</p>
-<h3>Which license do elite youth leagues actually ask for?</h3>
-<p>For most families only three rungs matter: Grassroots for rec, the D as the first national license, and the C as the usual floor for elite youth head coaches, with the B for academy heads and directors. A and Pro are career licenses for senior and professional environments.</p>
-<h3>I hold an old E or F License. Does it still count?</h3>
-<p>Yes. An E License plus the Introduction module meets the D prerequisites; an F License plus the Introduction, the 11v11 in-person course and one other in-person course also works. Details: <a href="https://help.ussoccer.com/s/article/How-do-I-obtain-my-D-license-in-the-Grassroots-Coaching-Pathway" rel="noopener">U.S. Soccer Help Center</a>.</p>
-<h3>Should I rush Grassroots courses before the 2027 change?</h3>
-<p>Not out of panic. Eligibility earned under today's rules is recognized through December 31, 2031. The practical reason to move now is simpler: if you want the D course in 2027, finishing the current prerequisites keeps both doors open while the new Player Development Courses roll out.</p>
-<h3>Where do I actually register?</h3>
-<p>Everything runs through the <a href="https://learning.ussoccer.com" rel="noopener">U.S. Soccer Learning Center</a>: create an account, take the free Introduction, then search course listings near you. This site is an independent guide and is not affiliated with U.S. Soccer.</p>
-</section>
+  <section>
+    <h2 class="sec">The 2027 change, on one timeline</h2>
+    <div class="timeline">
+      <div class="tl"><div class="when">Now</div><p>Grassroots courses, then the D as above.</p></div>
+      <div class="tl hot"><div class="when">Jan 1, 2027</div><p>Player Development Courses replace Grassroots: U6/U8, U10/U12, U14/U16, ~4 hours each.</p></div>
+      <div class="tl"><div class="when">2027</div><p>Restructured D Course follows.</p></div>
+      <div class="tl"><div class="when">Dec 31, 2031</div><p>Eligibility earned under today's rules recognized until here.</p></div>
+    </div>
+    <div class="callout"><b>Don't rush out of panic.</b> Want the D in 2027? Finishing current prerequisites keeps both doors open. <a href="https://help.ussoccer.com/s/article/Player-Development-and-D-Course" rel="noopener">Help Center source</a>.</div>
+  </section>
 
-</div>
+  <section id="faq">
+    <h2 class="sec">Common questions</h2>
+    <details><summary>How long to the D License from zero?</summary><p>Just over 10 hours of coursework (~$195 at typical 2026 fees), then the 9-week D. Scheduling is the slow part — most coaches spread it over a season.</p></details>
+    <details><summary>Do I need a license for my kid's rec team?</summary><p>U.S. Soccer doesn't require one for rec, but clubs often do: Introduction + age-group Grassroots, SafeSport, background check. Ask your registrar first.</p></details>
+    <details><summary>I hold an old E or F License. Does it count?</summary><p>Yes. E plus the Introduction meets the D prerequisites; F plus the Introduction, the 11v11 in-person course and one other in-person course also works.</p></details>
+    <details><summary>Where do I register?</summary><p>The <a href="https://learning.ussoccer.com" rel="noopener">U.S. Soccer Learning Center</a>: account, free Introduction, then course listings near you.</p></details>
+  </section>
 </main>
 
-<footer>
-<div class="wrap">
-<p><strong>LicensePathway</strong> — an independent guide to the US soccer coaching license pathway. Not affiliated with, endorsed by, or connected to U.S. Soccer. Requirements and fees change; the Learning Center listing for your course is the final word.</p>
-<div class="sisters">
-<span>More free tools:</span>
-<a href="https://gravel-calculator-six.vercel.app/">Gravel Calculator</a>
-<a href="https://etsy-fee-calculator-six.vercel.app/">Etsy Fee Calculator</a>
-<a href="https://whatnot-fee-calculator-fawn.vercel.app/">Whatnot Fee Calculator</a>
-<a href="https://stripe-fee-calculator-six.vercel.app/">Stripe Fee Calculator</a>
-<a href="https://youtube-monetization-checker-rust.vercel.app/">YouTube Monetization Checker</a>
-<a href="https://concrete-calculator-henna.vercel.app/">Concrete Calculator</a>
-<a href="https://llms-txt-generator-three-gamma.vercel.app/">llms.txt Generator</a>
-<a href="https://ebay-fee-calculator-xi.vercel.app/">eBay Fee Calculator</a>
-<a href="https://generator-size-calculator-sigma.vercel.app/">Generator Size Calculator</a>
-<a href="https://hyrox-training-plan-sepia.vercel.app/">HYROX Training Plan</a>
-<a href="https://eu-epr-cost-calculator-azure.vercel.app/">EU EPR Cost Calculator</a> &middot; <a href="https://tiktok-shop-fee-calculator.pages.dev/">TikTok Shop Fee Calculator</a>
+<footer><div class="col">
+  <p><b style="color:var(--ink)">LicensePathway</b> — independent guide, not affiliated with U.S. Soccer. The Learning Center listing is the final word.</p>
+  <p class="tools">More free tools:
+    <a href="https://gravel-calculator-six.vercel.app/">Gravel Calculator</a> ·
+    <a href="https://etsy-fee-calculator-six.vercel.app/">Etsy Fee Calculator</a> ·
+    <a href="https://whatnot-fee-calculator-fawn.vercel.app/">Whatnot Fee Calculator</a> ·
+    <a href="https://stripe-fee-calculator-six.vercel.app/">Stripe Fee Calculator</a> ·
+    <a href="https://youtube-monetization-checker-rust.vercel.app/">YouTube Monetization Checker</a> ·
+    <a href="https://concrete-calculator-henna.vercel.app/">Concrete Calculator</a> ·
+    <a href="https://llms-txt-generator-three-gamma.vercel.app/">llms.txt Generator</a> ·
+    <a href="https://ebay-fee-calculator-xi.vercel.app/">eBay Fee Calculator</a> ·
+    <a href="https://generator-size-calculator-sigma.vercel.app/">Generator Size Calculator</a> ·
+    <a href="https://hyrox-training-plan-sepia.vercel.app/">HYROX Training Plan</a> ·
+    <a href="https://eu-epr-cost-calculator-azure.vercel.app/">EU EPR Cost Calculator</a> ·
+    <a href="https://tiktok-shop-fee-calculator.pages.dev/">TikTok Shop Fee Calculator</a>
+  </p>
+  <p><a href="/privacy.html">Privacy</a> · Contact: <a href="mailto:hugo@kaimomedia.com">hugo@kaimomedia.com</a> · <a href="https://auditlab.site/" rel="noopener">GeoSeen AI Visibility Audit</a> — check whether ChatGPT and Perplexity mention your brand.</p>
+</div></footer>
+
+<div class="stickybar">
+  <div><div class="n" id="barNext">Next: Grassroots 7v7 or 9v9</div><div class="c" id="barMeta">2–4 hours · $25 online</div></div>
+  <button type="button" id="barShare">Share result</button>
 </div>
-<p><a href="/privacy.html">Privacy</a> · Contact: <a href="mailto:hugo@kaimomedia.com">hugo@kaimomedia.com</a></p>
-</div>
-<p><a href="https://auditlab.site/">GeoSeen AI Visibility Audit</a> — check whether ChatGPT and Perplexity mention your brand.</p></footer>
 
 <script>
-var state={};
+var state={have:'intro',team:'u12',goal:'club'};
+function rec(){
+  var h=state.have,t=state.team,g=state.goal;
+  if(h==='none')return{rung:'intro',title:'Next step: the free Introduction module',body:'Create a Learning Center account and take Introduction to Grassroots Coaching (about 20 minutes, free). Nothing else on the pathway opens until this is done. Then take the Grassroots course for your age group.',time:'20 minutes',cost:'Free',link:'https://learning.ussoccer.com',cta:'Open the Learning Center'};
+  if(h==='intro'){
+    var fmt={u8:'4v4',u12:'7v7 or 9v9',u13:'11v11',academy:'11v11',senior:'11v11'}[t];
+    return{rung:'grass',title:'Next step: Grassroots '+fmt,body:'Take the '+fmt+' course for your team — 2 hours online ($25) or 4 in person. Aiming at the D? You will need two in-person formats plus one online course in total.',time:'2–4 hours',cost:'$25 online · ~$25–$115 in person',link:'https://learning.ussoccer.com',cta:'Find a course'};
+  }
+  if(h==='grass'){
+    if(g==='volunteer')return{rung:'grass',title:'You may already have enough',body:'For recreational coaching, the Introduction plus your age-group Grassroots course (with SafeSport and a background check) is what most clubs ask for. The D License is the next rung only if you want competitive teams or a club job.',time:'—',cost:'—',link:'https://www.ussoccer.com/coaching',cta:'See the full pathway'};
+    return{rung:'d',title:'Next step: finish the D prerequisites, then the D License',body:'The D needs two in-person Grassroots courses in different formats plus one online course. Once those are done, the D itself runs about 9 weeks with two in-person weekends. Note the January 1, 2027 change: eligibility earned now is recognized through 2031.',time:'D course ≈ 9 weeks',cost:'D ≈ $300–$550',link:'https://help.ussoccer.com/s/article/How-do-I-obtain-my-D-license-in-the-Grassroots-Coaching-Pathway',cta:'Official D prerequisites'};
+  }
+  if(h==='d'){
+    if(g==='volunteer'||g==='club')return{rung:'c',title:'Next step: the C License — when the job asks for it',body:'Hold the D for at least 6 months, be 18+, and have an 11v11 team (U13+) to coach during the course. The C is the usual floor for elite youth head-coach roles; if your club does not require it yet, a season of D-level coaching experience is worth more than rushing.',time:'≈ 4 months',cost:'≈ $1,300–$1,950',link:'https://learning.ussoccer.com',cta:'Check C listings'};
+    return{rung:'c',title:'Next step: the C License',body:'You need the D held for 6+ months, age 18+, and access to an 11v11 team (U13+) throughout the roughly 4-month course with its 4-day in-person meeting.',time:'≈ 4 months',cost:'≈ $1,300–$1,950',link:'https://learning.ussoccer.com',cta:'Check C listings'};
+  }
+  if(h==='c')return{rung:'b',title:'Next step: apply for the B License',body:'Entry is application-based: C held 12+ months, 3+ years of coaching experience, and a team training at least 3 times a week. The course runs about 6 months with two 4-day in-person meetings.',time:'≈ 6 months',cost:'Published example $2,875 + travel',link:'https://learning.ussoccer.com',cta:'Check B applications'};
+  return{rung:'a',title:'Next step: A-Youth, A-Senior, then Pro',body:'Hold the B for at least a year, then apply: A-Youth (elite youth, about 10 months) or A-Senior (senior/college/pro, about 11 months). The Pro License sits above both and is application or invitation only, tied to a professional role.',time:'A ≈ 10–11 months · Pro ≈ 12 months',cost:'Set per course by U.S. Soccer',link:'https://www.ussoccer.com/coaching',cta:'See the pro pathway'};
+}
+function showResult(){
+  var r=rec(),el=document.getElementById('result');
+  el.innerHTML='<div class="rk">Your next step</div><h3>'+r.title.replace(/^Next step: /,'')+'</h3><p>'+r.body+'</p><div class="meta"><span class="chip">Time: '+r.time+'</span><span class="chip alt">Cost: '+r.cost+'</span></div><a class="cta" href="'+r.link+'" rel="noopener">'+r.cta+' →</a><button type="button" class="sharebtn" id="shareBtn">Copy link to this result</button>';
+  document.getElementById('shareBtn').addEventListener('click',function(){copyShare(this)});
+  document.querySelectorAll('.rung').forEach(function(x){x.classList.toggle('next',x.dataset.rung===r.rung)});
+  document.getElementById('barNext').textContent=r.title;
+  document.getElementById('barMeta').textContent=r.time+' · '+r.cost;
+  if(window.gtag)gtag('event','calculate',{tool:'license_finder',have:state.have,team:state.team,goal:state.goal});
+}
 document.querySelectorAll('.q').forEach(function(q){
   q.querySelectorAll('.opt').forEach(function(btn){
     btn.addEventListener('click',function(){
       q.querySelectorAll('.opt').forEach(function(b){b.classList.remove('sel')});
       btn.classList.add('sel');
       state[q.dataset.q]=btn.dataset.v;
-      if(state.have&&state.team&&state.goal) showResult();
+      showResult();
     });
   });
 });
-function rec(){
-  var h=state.have,t=state.team,g=state.goal;
-  if(h==='none')return{title:'Next step: the free Introduction module',body:'Create a Learning Center account and take Introduction to Grassroots Coaching (about 20 minutes, free). Nothing else on the pathway opens until this is done. Then take the Grassroots course for your age group.',time:'20 minutes',cost:'Free',link:'https://learning.ussoccer.com',cta:'Open the Learning Center'};
-  if(h==='intro'){
-    var fmt={u8:'4v4',u12:'7v7 or 9v9',u13:'11v11',academy:'11v11',senior:'11v11'}[t];
-    return{title:'Next step: Grassroots '+fmt,body:'Take the '+fmt+' Grassroots course for the team you coach — 2 hours online ($25) or 4 hours in person. If the D License is your target, plan on two in-person courses in different formats plus one online course in total.',time:'2–4 hours',cost:'$25 online · ~$25–$115 in person',link:'https://learning.ussoccer.com',cta:'Find a course'};
-  }
-  if(h==='grass'){
-    if(g==='volunteer')return{title:'You may already have enough',body:'For recreational coaching, the Introduction plus your age-group Grassroots course (with SafeSport and a background check) is what most clubs ask for. The D License is the next rung only if you want competitive teams or a club job.',time:'—',cost:'—',link:'https://www.ussoccer.com/coaching',cta:'See the full pathway'};
-    return{title:'Next step: finish the D prerequisites, then the D License',body:'The D needs two in-person Grassroots courses in different formats plus one online course. Once those are done, the D itself runs about 9 weeks with two in-person weekends. Note the January 1, 2027 change: eligibility earned now is recognized through 2031.',time:'D course ≈ 9 weeks',cost:'D ≈ $300–$550',link:'https://help.ussoccer.com/s/article/How-do-I-obtain-my-D-license-in-the-Grassroots-Coaching-Pathway',cta:'Official D prerequisites'};
-  }
-  if(h==='d'){
-    if(g==='volunteer'||g==='club')return{title:'Next step: the C License — when the job asks for it',body:'Hold the D for at least 6 months, be 18+, and have an 11v11 team (U13+) to coach during the course. The C is the usual floor for elite youth head-coach roles; if your club does not require it yet, a season of D-level coaching experience is worth more than rushing.',time:'≈ 4 months',cost:'≈ $1,300–$1,950',link:'https://learning.ussoccer.com',cta:'Check C listings'};
-    return{title:'Next step: the C License',body:'You need the D held for 6+ months, age 18+, and access to an 11v11 team (U13+) throughout the roughly 4-month course with its 4-day in-person meeting.',time:'≈ 4 months',cost:'≈ $1,300–$1,950',link:'https://learning.ussoccer.com',cta:'Check C listings'};
-  }
-  if(h==='c')return{title:'Next step: apply for the B License',body:'Entry is application-based: C held 12+ months, 3+ years of coaching experience, and a team training at least 3 times a week. The course runs about 6 months with two 4-day in-person meetings.',time:'≈ 6 months',cost:'Published example $2,875 + travel',link:'https://learning.ussoccer.com',cta:'Check B applications'};
-  return{title:'Next step: A-Youth, A-Senior, then Pro',body:'Hold the B for at least a year, then apply: A-Youth (elite youth, about 10 months) or A-Senior (senior/college/pro, about 11 months). The Pro License sits above both and is application or invitation only, tied to a professional role.',time:'A ≈ 10–11 months · Pro ≈ 12 months',cost:'Set per course by U.S. Soccer',link:'https://www.ussoccer.com/coaching',cta:'See the pro pathway'};
+function shareURL(){
+  return location.origin+location.pathname+'?have='+state.have+'&team='+state.team+'&goal='+state.goal;
 }
-function showResult(){
-  var r=rec(),el=document.getElementById('result');
-  el.innerHTML='<h3>'+r.title+'</h3><p>'+r.body+'</p><div class="meta"><span class="chip">Time: '+r.time+'</span><span class="chip alt">Cost: '+r.cost+'</span></div><a class="cta" href="'+r.link+'" rel="noopener">'+r.cta+' →</a>';
-  el.style.display='block';
-  if(window.gtag)gtag('event','calculate',{tool:'license_finder',have:state.have,team:state.team,goal:state.goal});
+function copyShare(btn){
+  var url=shareURL();
+  history.replaceState(null,'',url);
+  function done(){var t=btn.textContent;btn.textContent='Link copied ✓';setTimeout(function(){btn.textContent=t},2000)}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(url).then(done,function(){prompt('Copy your result link:',url)});
+  else prompt('Copy your result link:',url);
+  if(window.gtag)gtag('event','share',{tool:'license_finder'});
 }
+document.getElementById('barShare').addEventListener('click',function(){copyShare(this)});
 document.querySelectorAll('a[href^="http"]').forEach(function(a){
   a.addEventListener('click',function(){if(window.gtag)gtag('event','outbound_click',{url:a.href});});
 });
+// restore shared answers, else the pre-filled example renders immediately
+(function(){
+  var p=new URLSearchParams(location.search);
+  ['have','team','goal'].forEach(function(k){
+    var v=p.get(k);if(!v)return;
+    var q=document.querySelector('.q[data-q="'+k+'"]');
+    var btn=q.querySelector('.opt[data-v="'+v+'"]');
+    if(btn){q.querySelectorAll('.opt').forEach(function(b){b.classList.remove('sel')});btn.classList.add('sel');state[k]=v;}
+  });
+  showResult();
+})();
 </script>
 </body>
 </html>
