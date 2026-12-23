@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grassroots Ends Jan 1, 2027 — Player Development Transition &amp; D Eligibility Checker</title>
+<meta name="description" content="U.S. Soccer replaces Grassroots courses with Player Development Courses on January 1, 2027. Tap what you hold to see what you still need for the D Course, whether to finish an old Grassroots course by December 31, 2026, and where to find courses in your state.">
+<link rel="canonical" href="https://soccer-coaching-license-two.vercel.app/grassroots-2027-transition-checker.html">
+<meta property="og:title" content="Grassroots → Player Development Courses (2027): check your D eligibility">
+<meta property="og:description" content="Free checker built on U.S. Soccer's five transition scenarios: what you hold, what you still need, and whether rushing an old course before Dec 31, 2026 is worth it.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://soccer-coaching-license-two.vercel.app/grassroots-2027-transition-checker.html">
+<meta property="og:image" content="https://soccer-coaching-license-two.vercel.app/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/favicon-180.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"2027 Grassroots Transition & D Eligibility Checker","url":"https://soccer-coaching-license-two.vercel.app/grassroots-2027-transition-checker.html","applicationCategory":"EducationalApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Check what you still need for the U.S. Soccer D Course after Grassroots courses are replaced by Player Development Courses on January 1, 2027."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"When do Grassroots courses end?","acceptedAnswer":{"@type":"Answer","text":"You can complete a current Grassroots course (4v4, 7v7, 9v9, 11v11) through December 31, 2026. From January 1, 2027 they are replaced by three Player Development Courses (U6/U8, U10/U12, U14/U16), per the U.S. Soccer Help Center."}},{"@type":"Question","name":"I already meet the old D prerequisites. Do I need anything extra?","acceptedAnswer":{"@type":"Answer","text":"No extra introductory coursework. Previous D eligibility met in full is recognized through December 31, 2031, per the U.S. Soccer Help Center."}},{"@type":"Question","name":"I hold one in-person Grassroots license. What do I need for the D in 2027?","acceptedAnswer":{"@type":"Answer","text":"Complete all three age-group Player Development online modules. No additional in-person introductory course is required under the transition rules."}},{"@type":"Question","name":"I only hold online Grassroots licenses. What do I need?","acceptedAnswer":{"@type":"Answer","text":"One full Player Development Course (online module plus in-person experience) and the other two age-group online modules."}},{"@type":"Question","name":"Where do I find Player Development or D courses in my state?","acceptedAnswer":{"@type":"Answer","text":"All courses are listed in the U.S. Soccer Learning Center under Courses, then Available Courses, with filters for your area. State and member associations host in-person courses; if nothing is listed near you, none has been scheduled or posted yet."}}]}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-00WL6ZTP18"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-00WL6ZTP18');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700;8..60,900&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#8a1420;--red2:#6d0f19;--ink:#16130f;--muted:#5d574e;--line:#e3ded4;--wash:#faf7f1}
+*{box-sizing:border-box;margin:0}
+body{background:#fff;color:var(--ink);font-family:"Source Sans 3",-apple-system,sans-serif;font-size:17.5px;line-height:1.55}
+h1,h2,h3,.serif{font-family:"Source Serif 4",Georgia,serif}
+a{color:var(--red)}
+.col{max-width:860px;margin:0 auto;padding:0 22px}
+header{border-top:6px solid var(--red);border-bottom:1px solid var(--ink)}
+.mast{display:flex;align-items:baseline;gap:16px;padding:18px 22px 14px}
+.wordmark{font-family:"Source Serif 4",serif;font-weight:900;font-size:27px;letter-spacing:-.01em;color:var(--ink);text-decoration:none}
+.wordmark span{color:var(--red)}
+.mast .tag{color:var(--muted);font-size:15px}
+.mast nav{margin-left:auto;display:flex;gap:18px;font-weight:600;font-size:15.5px}
+.mast nav a{color:var(--ink);text-decoration:none}
+.hero{padding:22px 22px 6px}
+.kicker{color:var(--red);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(30px,4.6vw,42px);line-height:1.07;font-weight:900;letter-spacing:-.015em;margin:10px 0 12px}
+.lede{font-size:18px;color:#332e26;max-width:40em}
+.lede b{color:var(--red2)}
+.deadline{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.deadline span{border:1.5px solid var(--ink);border-radius:6px;padding:5px 12px;font-weight:700;font-size:15px;background:var(--wash)}
+.deadline .hot{border-color:var(--red);color:var(--red2);background:#fdf3f3}
+.checker{border:1.5px solid var(--ink);margin:16px 0 0;padding:18px 22px;background:#fff}
+.checker-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:26px;align-items:start}
+.checker .result{position:sticky;top:18px;margin-top:0}
+.checker h2{font-size:24px}
+.checker .sub{color:var(--muted);font-size:15px;margin:2px 0 14px}
+.q{margin-bottom:13px}
+.q p{font-weight:700;margin-bottom:8px}
+.q p .no{color:var(--red);font-family:"Source Serif 4",serif}
+.q .hint{font-weight:400;color:var(--muted);font-size:14.5px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{border:1.5px solid #b9b2a4;background:#fff;border-radius:999px;padding:8px 14px;font-size:15px;cursor:pointer;font-family:inherit;color:var(--ink);min-height:42px}
+.opt.sel{background:var(--ink);color:#fff;border-color:var(--ink)}
+.opt:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.result{border-left:6px solid var(--red);background:var(--wash);padding:18px 20px}
+.result .rk{font-size:12.5px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--red)}
+.result h3{font-size:25px;line-height:1.15;margin:4px 0 8px}
+.result p{color:#332e26;font-size:16px;margin-bottom:8px}
+.result ul{margin:6px 0 10px 20px;color:#332e26;font-size:16px}
+.meta{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin:12px 0}
+.chip{border:1.5px solid var(--ink);border-radius:6px;padding:5px 12px;font-weight:600;font-size:15px;background:#fff}
+.chip.alt{border-color:var(--red);color:var(--red2)}
+.cta{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:4px}
+.sharebtn{display:block;margin-top:10px;background:#fff;border:1.5px solid var(--ink);border-radius:4px;padding:11px 18px;font-weight:700;cursor:pointer;font-family:inherit;font-size:16px}
+section{margin:44px 0}
+h2.sec{font-size:31px;font-weight:900;border-bottom:2.5px solid var(--ink);padding-bottom:8px;margin-bottom:6px}
+.sub{color:var(--muted);margin-bottom:18px}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:8px}
+.tl{border-top:3px solid var(--ink);padding:12px 14px 0 0;position:relative}
+.tl:before{content:"";position:absolute;top:-8px;left:0;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--ink)}
+.tl.hot{border-top-color:var(--red)}
+.tl.hot:before{border-color:var(--red);background:var(--red)}
+.tl .when{font-family:"Source Serif 4",serif;font-weight:900;font-size:19px}
+.tl.hot .when{color:var(--red2)}
+.tl p{font-size:15.5px;color:#45403a;margin-top:3px;padding-right:8px}
+table{width:100%;border-collapse:collapse;font-size:16px;margin-top:8px}
+th{font-family:"Source Serif 4",serif;text-align:left;border-bottom:2.5px solid var(--ink);padding:8px 10px 8px 0}
+td{border-bottom:1px solid var(--line);padding:11px 10px 11px 0;vertical-align:top;color:#332e26}
+td:first-child{font-weight:700;color:var(--ink)}
+.callout{border:1.5px solid var(--red);background:#fdf3f3;padding:18px 20px;margin-top:22px}
+.callout b{color:var(--red2)}
+.steps{margin:8px 0 0 22px;color:#332e26}
+.steps li{margin-bottom:9px}
+.waitlist{border:1.5px solid var(--ink);background:var(--wash);padding:20px 22px;box-shadow:6px 6px 0 #efe9dd}
+.waitlist h3{font-size:24px;margin-bottom:6px}
+.waitlist p{color:#332e26;font-size:16px;margin-bottom:10px}
+.wl-opts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.wl-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.wl-row input{flex:1 1 180px;border:1.5px solid #b9b2a4;border-radius:4px;padding:11px 13px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+.wl-note{font-size:14.5px;color:var(--muted)}
+details{border-bottom:1px solid var(--line);padding:15px 2px}
+summary{font-family:"Source Serif 4",serif;font-weight:700;font-size:19px;cursor:pointer}
+details p{margin-top:9px;color:#332e26}
+.sources{font-size:15px;color:var(--muted)}
+.sources li{margin-bottom:6px}
+footer{border-top:2.5px solid var(--ink);margin-top:48px;padding:24px 0 30px;color:var(--muted);font-size:15px}
+footer a{color:var(--ink)}
+footer .tools{line-height:2.05}
+.stickybar{display:none;position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2.5px solid var(--red);align-items:center;gap:14px;padding:9px 18px calc(9px + env(safe-area-inset-bottom));z-index:50}
+.stickybar .n{font-family:"Source Serif 4",serif;font-weight:900;font-size:17px;line-height:1.15}
+.stickybar .c{font-size:13.5px;color:var(--muted)}
+.stickybar button{margin-left:auto;background:var(--red);color:#fff;border:0;border-radius:4px;padding:10px 16px;font-weight:700;cursor:pointer;font-family:inherit;flex:none}
+@media(max-width:680px){
+ .hero{padding:14px 22px 6px}
+ h1{font-size:29px;margin:8px 0 10px}
+ .lede{font-size:16.5px;line-height:1.45}
+ .checker{padding:15px 16px;margin-top:12px}
+ .checker-grid{grid-template-columns:1fr}
+ .checker .result{position:static}
+ body{padding-bottom:74px}
+ .stickybar{display:flex}
+ .mast nav,.mast .tag{display:none}
+ .timeline{grid-template-columns:1fr 1fr;gap:22px 10px}
+ table{font-size:15px}
+}
+</style>
+</head>
+<body>
+<header><div class="col mast">
+  <a class="wordmark" href="/">License<span>Pathway</span></a>
+  <div class="tag">A youth-coaching handbook, Grassroots to Pro</div>
+  <nav><a href="/">Pathway</a><a href="#checker">2027 checker</a><a href="#state">Your state</a><a href="#waitlist">Reminders</a></nav>
+</div></header>
+
+<div class="col hero">
+  <div class="kicker">U.S. Soccer 2027 change · Independent guide</div>
+  <h1>Grassroots ends Jan 1, 2027. What do you still need?</h1>
+  <p class="lede">Three age-banded <b>Player Development Courses</b> (U6/U8, U10/U12, U14/U16) replace the Grassroots courses, followed by a restructured D Course. Tap what you hold — the checker applies U.S. Soccer's five transition scenarios to you.</p>
+  <div class="deadline">
+    <span class="hot">Old Grassroots courses: finish by Dec 31, 2026</span>
+    <span>New courses start Jan 1, 2027</span>
+    <span>Old eligibility honored through Dec 31, 2031</span>
+  </div>
+
+  <div class="checker" id="checker">
+    <h2>Free eligibility checker</h2>
+    <p class="sub">Example pre-filled — change any answer, the result updates instantly. Nothing you tap is sent to us.</p>
+    <div class="checker-grid"><div>
+    <div class="q" data-q="ip">
+      <p><span class="no">1 ·</span> In-person Grassroots formats completed <span class="hint">(4v4 / 7v7 / 9v9 / 11v11, count different formats)</span></p>
+      <div class="opts">
+        <button type="button" class="opt" data-v="0">None</button>
+        <button type="button" class="opt sel" data-v="1">1 format</button>
+        <button type="button" class="opt" data-v="2">2 or more formats</button>
+      </div>
+    </div>
+    <div class="q" data-q="also">
+      <p><span class="no">2 ·</span> Also hold <span class="hint">(tap all that apply)</span></p>
+      <div class="opts">
+        <button type="button" class="opt sel" data-v="online">Online Grassroots</button>
+        <button type="button" class="opt" data-v="intro">Introduction module</button>
+        <button type="button" class="opt" data-v="e">E License</button>
+        <button type="button" class="opt" data-v="f">F License</button>
+        <button type="button" class="opt" data-v="d">D License or higher</button>
+      </div>
+    </div>
+    <div class="q" data-q="goal">
+      <p><span class="no">3 ·</span> Your goal</p>
+      <div class="opts">
+        <button type="button" class="opt sel" data-v="d2027">Enter the D Course in 2027</button>
+        <button type="button" class="opt" data-v="dlater">D later, no hurry</button>
+        <button type="button" class="opt" data-v="agegroup">Just coach my age group well</button>
+      </div>
+    </div>
+    </div><div class="result" id="result" aria-live="polite"></div></div>
+  </div>
+</div>
+
+<main class="col">
+  <section>
+    <h2 class="sec">What changes, on one timeline</h2>
+    <div class="timeline">
+      <div class="tl"><div class="when">Dec 31, 2026</div><p>Last day to complete a current Grassroots course. After this you can no longer register for or take one in the Learning Center.</p></div>
+      <div class="tl hot"><div class="when">Jan 1, 2027</div><p>Player Development Courses replace Grassroots: U6/U8, U10/U12, U14/U16 — each about 4 hours total (~1 hour online + ~2–3 hours in person).</p></div>
+      <div class="tl"><div class="when">2027</div><p>Restructured D Course follows, built on the Player Development foundation. Registration runs through State Associations and other U.S. Soccer Education Providers.</p></div>
+      <div class="tl"><div class="when">Dec 31, 2031</div><p>Previous D eligibility met in full is recognized until here. From Jan 1, 2032, everyone meets the new standard requirements.</p></div>
+    </div>
+    <p style="margin-top:18px;color:#332e26">The shift is from game format to age group: instead of 4v4 / 7v7 / 9v9 / 11v11, you start with the age band you actually coach. Completing both parts of a Player Development Course earns a <b>Player Development Certificate</b> rather than a Grassroots License, and the redesigned D awards a <b>diploma</b> rather than a license (Ohio Soccer Association, Dec 16, 2026). The redesigned D runs about one month with more than 40 hours of learning, virtual meetings, independent coursework and two in-person weekends (same source). Full pathway and fees: <a href="/">the license ladder</a> · <a href="/ussf-d-license-cost.html">USSF D License cost by host</a>.</p>
+  </section>
+
+  <section>
+    <h2 class="sec">The five transition scenarios</h2>
+    <p class="sub">For coaches who have not met the previous D requirements in full by January 1, 2027 — plus the already-eligible case. Wording follows the U.S. Soccer Help Center FAQ and the Ohio Soccer Association summary of the same rules.</p>
+    <table>
+      <tr><th>You hold</th><th>Still needed for D Course entry</th></tr>
+      <tr><td>Already eligible for the D Course</td><td>No additional introductory coursework. Recognized through Dec 31, 2031.</td></tr>
+      <tr><td>One or more in-person Grassroots Licenses</td><td>All three age-group Player Development <b>online modules</b>. No extra in-person introductory course.</td></tr>
+      <tr><td>Online-only Grassroots License(s)</td><td>One full Player Development Course (online module + in-person experience), plus the other two age-group online modules.</td></tr>
+      <tr><td>E License</td><td>All three age-group Player Development online modules.</td></tr>
+      <tr><td>F License</td><td>One full Player Development Course (online module + in-person experience), plus the other two age-group online modules.</td></tr>
+    </table>
+    <div class="callout"><b>Starting from zero in 2027?</b> The new standard is: at least 16 years old, all three online Player Development modules completed, at least one Player Development Certificate (the matching in-person experience), and access to players and a coaching environment (Ohio Soccer Association summary). That is one in-person introductory course, where the old route asked for two in-person Grassroots formats plus one online course.</div>
+  </section>
+
+  <section id="state">
+    <h2 class="sec">Find courses in your state</h2>
+    <p class="sub">In-person courses are hosted by state and member associations, so availability is local. There is no single national calendar — check in this order:</p>
+    <ol class="steps">
+      <li><b>U.S. Soccer Learning Center</b> — <a href="https://learning.ussoccer.com" rel="noopener">learning.ussoccer.com</a>: open <b>Courses → Available Courses</b>, pick the course level, then filter to your area. This is where every listed course lives, including 2027 Player Development and D courses as hosts post them.</li>
+      <li><b>Nothing listed near you?</b> Per the U.S. Soccer Help Center, that means no course has been scheduled or posted yet — it does not mean your state is not running any. Check back, and ask your state association about scheduling.</li>
+      <li><b>Your state / member association</b> — find it in U.S. Soccer's member directory at <a href="https://www.ussoccer.com/organization-members" rel="noopener">ussoccer.com/organization-members</a>, then look for its coaching-education page. Example: the Ohio Soccer Association already lists 2027 courses and says more will be added through the year.</li>
+      <li><b>Before Dec 31, 2026:</b> if the checker says finishing an old course is worth it for you, the Learning Center filter above is also where remaining Grassroots seats would show. In-person seats depend entirely on your local hosts.</li>
+    </ol>
+  </section>
+
+  <section id="waitlist">
+    <h2 class="sec">Deadline reminders &amp; coaches circle</h2>
+    <p class="sub">We are building two paid extras — deadline/course-opening reminders for your state, and a small coaches circle for people on this pathway. Neither is on sale yet and nothing is charged now. Join the free waitlist and we will email you when they open, plus the key 2027 dates.</p>
+    <div class="waitlist">
+      <h3>Join the free waitlist</h3>
+      <p>Tap what you want, add your state, and send the pre-filled email. Your checker result rides along so reminders match your situation.</p>
+      <div class="wl-opts" id="wlOpts">
+        <button type="button" class="opt sel" data-v="Deadline &amp; course-opening reminders">Deadline &amp; course-opening reminders</button>
+        <button type="button" class="opt" data-v="Coaches circle">Coaches circle</button>
+        <button type="button" class="opt" data-v="Both">Both</button>
+      </div>
+      <div class="wl-row">
+        <input id="wlState" type="text" placeholder="Your state (e.g. Ohio)" autocomplete="address-level1">
+        <input id="wlAge" type="text" placeholder="Age group you coach (e.g. U10)">
+        <a class="cta" id="wlSend" href="mailto:hugo@kaimomedia.com">Email to join →</a>
+      </div>
+      <p class="wl-note">Opens your own email app addressed to hugo@kaimomedia.com — no account, no payment, no card. We use waitlist emails only for these updates; see <a href="/privacy.html">Privacy</a>. Prefer to write it yourself? Email <a href="mailto:hugo@kaimomedia.com?subject=2027%20transition%20waitlist">hugo@kaimomedia.com</a> with your state and what you hold.</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2 class="sec">Common questions</h2>
+    <details><summary>Should I rush a Grassroots course before Dec 31, 2026?</summary><p>Only if it completes your old D eligibility — for example, two in-person formats done and just the online course missing. If you hold one in-person license, the transition path (three online modules, no extra in-person course) is usually less work than hunting a second in-person seat. Run the checker above with your exact holdings.</p></details>
+    <details><summary>I am partway through a Grassroots or D course. What happens?</summary><p>Grassroots coursework can be completed through Dec 31, 2026 and counts toward D entry through Dec 31, 2031. If you are enrolled in a D Course that starts in 2026, you may continue even if it ends in 2027, and completion still counts for C Course entry (U.S. Soccer Help Center).</p></details>
+    <details><summary>I already hold a D License. Does this affect me?</summary><p>An actively held D License continues to be recognized for entry into the C Course, and both the legacy D and the redesigned D remain recognized for C entry after Dec 31, 2031. C eligibility requirements remain consistent (U.S. Soccer Help Center).</p></details>
+    <details><summary>What if I only coach my kid's team?</summary><p>Player Development Courses are designed to stand on their own for grassroots and entry-level coaches — take the age band you coach. Whether your club requires a certificate is your club's or state association's call; ask your registrar before paying for more.</p></details>
+    <details><summary>Where do I actually register?</summary><p>The <a href="https://learning.ussoccer.com" rel="noopener">U.S. Soccer Learning Center</a>. 2027 registration runs through State Associations and other U.S. Soccer Education Providers, with listings in the Learning Center.</p></details>
+  </section>
+
+  <section>
+    <h2 class="sec">Sources</h2>
+    <ul class="sources">
+      <li>U.S. Soccer Help Center, “Player Development and D Course” — <a href="https://help.ussoccer.com/s/article/Player-Development-and-D-Course" rel="noopener">help.ussoccer.com</a> (checked Dec 23, 2026).</li>
+      <li>U.S. Soccer Help Center, “How do I obtain my D license in the Grassroots Coaching Pathway?” — old prerequisites: two different in-person formats plus one online course; E/F routes (checked Dec 23, 2026).</li>
+      <li>Ohio Soccer Association, “U.S. Soccer Announces Changes to Coaching Education Pathway for 2027,” published Dec 16, 2026 — certificate/diploma wording, redesigned D format, five-row transition table, new-standard requirements.</li>
+      <li>U.S. Soccer Help Center, “Where can I find information on upcoming Grassroots Courses?” — Learning Center listing and filtering; unlisted means not yet scheduled.</li>
+      <li>U.S. Soccer, <a href="https://www.ussoccer.com/coaching" rel="noopener">ussoccer.com/coaching</a> and member directory <a href="https://www.ussoccer.com/organization-members" rel="noopener">ussoccer.com/organization-members</a>.</li>
+    </ul>
+    <p class="sources" style="margin-top:10px">Independent guide, not affiliated with U.S. Soccer. The Learning Center listing and your state association are the final word on eligibility and seats.</p>
+  </section>
+</main>
+
+<footer><div class="col">
+  <p><b style="color:var(--ink)">LicensePathway</b> — independent guide, not affiliated with U.S. Soccer. The Learning Center listing is the final word.</p>
+  <p class="tools">More on this site: <a href="/">License pathway &amp; finder</a> · <a href="/ussf-d-license-cost.html">USSF D License cost</a><br>More free tools:
+    <a href="https://gravel-calculator-six.vercel.app/">Gravel Calculator</a> ·
+    <a href="https://etsy-fee-calculator-six.vercel.app/">Etsy Fee Calculator</a> ·
+    <a href="https://whatnot-fee-calculator-fawn.vercel.app/">Whatnot Fee Calculator</a> ·
+    <a href="https://stripe-fee-calculator-six.vercel.app/">Stripe Fee Calculator</a> ·
+    <a href="https://youtube-monetization-checker-rust.vercel.app/">YouTube Monetization Checker</a> ·
+    <a href="https://concrete-calculator-henna.vercel.app/">Concrete Calculator</a> ·
+    <a href="https://llms-txt-generator-three-gamma.vercel.app/">llms.txt Generator</a> ·
+    <a href="https://ebay-fee-calculator-xi.vercel.app/">eBay Fee Calculator</a> ·
+    <a href="https://generator-size-calculator-sigma.vercel.app/">Generator Size Calculator</a> ·
+    <a href="https://hyrox-training-plan-sepia.vercel.app/">HYROX Training Plan</a> ·
+    <a href="https://eu-epr-cost-calculator-azure.vercel.app/">EU EPR Cost Calculator</a> ·
+    <a href="https://tiktok-shop-fee-calculator.pages.dev/">TikTok Shop Fee Calculator</a>
+  </p>
+  <p><a href="/privacy.html">Privacy</a> · Contact: <a href="mailto:hugo@kaimomedia.com">hugo@kaimomedia.com</a> · <a href="https://auditlab.site/" rel="noopener">GeoSeen AI Visibility Audit</a> — check whether ChatGPT and Perplexity mention your brand.</p>
+</div></footer>
+
+<div class="stickybar">
+  <div><div class="n" id="barVerdict">Your verdict</div><div class="c" id="barMeta"></div></div>
+  <button type="button" id="barShare">Share result</button>
+</div>
+
+<script>
+var state={ip:1,online:true,intro:false,e:false,f:false,d:false,goal:'d2027'};
+/* evaluate-start */
+function evaluate(s){
+  var now=new Date();var daysLeft=Math.round((Date.UTC(2026,11,31)-Date.UTC(now.getFullYear(),now.getMonth(),now.getDate()))/86400000);
+  var oldEligible=(s.ip>=2&&s.online)||(s.e&&s.intro);
+  var r={};
+  if(s.d){
+    r.verdict='No transition coursework needed';
+    r.title='You are past this change';
+    r.need=['An actively held D License keeps counting for C Course entry — including after Dec 31, 2031.'];
+    r.rush='No rush. Nothing about the Grassroots shutdown changes your standing.';
+    r.bar='D held — no transition coursework';
+  }else if(oldEligible){
+    r.verdict='Already D-eligible — nothing extra';
+    r.title='You already meet the old D prerequisites';
+    r.need=['No additional introductory coursework for D Course entry.','Your eligibility is recognized through Dec 31, 2031.'];
+    r.rush='No need to rush old courses. Enter the redesigned D when a course in your state suits you.';
+    r.bar='Already D-eligible — nothing extra';
+  }else if(s.e&&!s.intro){
+    r.verdict='One free module from eligible';
+    r.title='E License + Introduction module = D-eligible';
+    r.need=['Complete the Introduction to Grassroots Coaching module — under the old rules, E plus the Introduction meets the D prerequisites.','Alternative from Jan 1, 2027: all three Player Development online modules.'];
+    r.rush='Do the Introduction module now rather than waiting for the three-module route.';
+    r.bar='E held — add the Introduction module';
+  }else if(s.f&&s.intro&&s.ip>=2){
+    r.verdict='Check first: you may already be eligible';
+    r.title='F License route may already cover you';
+    r.need=['Under the old rules, F License + Introduction module + 11v11 in-person + one other in-person format meets the D prerequisites.','If one of your in-person formats is 11v11, you are already D-eligible through Dec 31, 2031. If not, the transition path is all three Player Development online modules.'];
+    r.rush='Confirm your formats in your Learning Center profile before rushing anything.';
+    r.bar='F route: check if already eligible';
+  }else if(s.ip>=1||s.e){
+    r.verdict='3 online modules, no in-person course';
+    r.title='Transition path: three online modules';
+    r.need=['Complete all three age-group Player Development online modules (U6/U8, U10/U12, U14/U16) from Jan 1, 2027.','No additional in-person introductory course is required for you.'];
+    if(s.ip>=2&&!s.online){
+      r.rush='Worth one quick move: a single online Grassroots course finished by Dec 31, 2026 completes your old eligibility instead of three modules later.';
+    }else if(s.ip===1&&s.online){
+      r.rush='Rushing is optional: one more different in-person format by Dec 31, 2026 would complete the old route, but three online modules in 2027 need no in-person seat. Most coaches in your spot can wait.';
+    }else{
+      r.rush='No panic: finishing the old route by Dec 31, 2026 would take more courses than the three online modules waiting in 2027.';
+    }
+    r.bar='Still need: 3 online modules';
+  }else if(s.online||s.f){
+    r.verdict='1 full course + 2 online modules';
+    r.title='Transition path: one full course, two modules';
+    r.need=['Complete one full Player Development Course — online module plus in-person experience — in any age band.','Plus the other two age-group online modules.'];
+    r.rush='Rushing the old route means two in-person formats by Dec 31, 2026 — only realistic if your state still lists seats. Otherwise plan on the 2027 path.';
+    r.bar='Still need: 1 full course + 2 modules';
+  }else{
+    r.verdict='Start fresh in 2027: 1 full course + 2 modules';
+    r.title='New standard path from Jan 1, 2027';
+    r.need=['Be at least 16, complete all three online Player Development modules, and earn one Player Development Certificate (matching in-person experience).','You also need access to players and a coaching environment for the D Course.'];
+    r.rush='No reason to rush old Grassroots courses for D eligibility. Take one now only if your club requires it this season.';
+    r.bar='New path: 1 full course + 2 modules';
+  }
+  if(s.goal==='agegroup'&&!s.d){
+    r.need.push('Coaching only your age group? A single Player Development Course in that band stands on its own — D eligibility is optional.');
+  }
+  if(daysLeft>=0){r.days='Old Grassroots courses can be finished for '+daysLeft+' more day'+(daysLeft===1?'':'s')+' (through Dec 31, 2026).';}
+  else{r.days='Grassroots courses ended Dec 31, 2026 — the Player Development path above is the route now.';}
+  return r;
+}
+/* evaluate-end */
+function showResult(){
+  var r=evaluate(state),el=document.getElementById('result');
+  var items=r.need.map(function(x){return '<li>'+x+'</li>'}).join('');
+  el.innerHTML='<div class="rk">Your verdict</div><h3>'+r.title+'</h3><ul>'+items+'</ul><p><b>Rush an old course?</b> '+r.rush+'</p><div class="meta"><span class="chip alt">'+r.verdict+'</span><span class="chip">'+r.days+'</span></div><a class="cta" href="https://learning.ussoccer.com" rel="noopener">Check courses in the Learning Center →</a><button type="button" class="sharebtn" id="shareBtn">Copy link to this result</button>';
+  document.getElementById('shareBtn').addEventListener('click',function(){copyShare(this)});
+  document.getElementById('barVerdict').textContent=r.bar;
+  document.getElementById('barMeta').textContent=r.days;
+  updateWaitlist(r);
+  if(window.gtag)gtag('event','calculate',{tool:'transition_2027_checker',ip:state.ip,online:state.online,e:state.e,f:state.f,d:state.d,goal:state.goal,verdict:r.verdict});
+}
+function shareURL(){
+  var also=['online','intro','e','f','d'].filter(function(k){return state[k]}).join(',');
+  return location.origin+location.pathname+'?ip='+state.ip+'&also='+also+'&goal='+state.goal;
+}
+function copyShare(btn){
+  var url=shareURL();
+  history.replaceState(null,'',url);
+  function done(){var t=btn.textContent;btn.textContent='Link copied ✓';setTimeout(function(){btn.textContent=t},2000)}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(url).then(done,function(){prompt('Copy your result link:',url)});
+  else prompt('Copy your result link:',url);
+  if(window.gtag)gtag('event','share',{tool:'transition_2027_checker'});
+}
+document.getElementById('barShare').addEventListener('click',function(){copyShare(this)});
+document.querySelectorAll('.q').forEach(function(q){
+  q.querySelectorAll('.opt').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(q.dataset.q==='also'){
+        btn.classList.toggle('sel');
+        state[btn.dataset.v]=btn.classList.contains('sel');
+      }else{
+        q.querySelectorAll('.opt').forEach(function(b){b.classList.remove('sel')});
+        btn.classList.add('sel');
+        if(q.dataset.q==='ip')state.ip=parseInt(btn.dataset.v,10);
+        else state.goal=btn.dataset.v;
+      }
+      showResult();
+    });
+  });
+});
+var wlWant='Deadline & course-opening reminders';
+document.querySelectorAll('#wlOpts .opt').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    document.querySelectorAll('#wlOpts .opt').forEach(function(b){b.classList.remove('sel')});
+    btn.classList.add('sel');
+    wlWant=btn.textContent.trim();
+    showResult();
+  });
+});
+['wlState','wlAge'].forEach(function(id){
+  document.getElementById(id).addEventListener('input',function(){updateWaitlist(evaluate(state))});
+});
+function updateWaitlist(r){
+  var st=document.getElementById('wlState').value.trim();
+  var age=document.getElementById('wlAge').value.trim();
+  var holds=[];
+  if(state.ip>0)holds.push(state.ip>=2?'2+ in-person Grassroots formats':'1 in-person Grassroots format');
+  ['online','intro','e','f','d'].forEach(function(k){if(state[k])holds.push({online:'online Grassroots',intro:'Introduction module',e:'E License',f:'F License',d:'D License or higher'}[k])});
+  var body='Hi, please add me to the free waitlist.\n\nI want: '+wlWant+'\nState: '+(st||'(add your state)')+'\nAge group I coach: '+(age||'(add age group)')+'\nI hold: '+(holds.join(', ')||'nothing yet')+'\nChecker verdict: '+r.verdict+'\n\nNo payment taken — email me when it opens.';
+  document.getElementById('wlSend').href='mailto:hugo@kaimomedia.com?subject='+encodeURIComponent('2027 transition waitlist — '+wlWant)+'&body='+encodeURIComponent(body);
+}
+document.getElementById('wlSend').addEventListener('click',function(){
+  if(window.gtag)gtag('event','waitlist_click',{tool:'transition_2027_checker',want:wlWant});
+});
+document.querySelectorAll('a[href^="http"]').forEach(function(a){
+  a.addEventListener('click',function(){if(window.gtag)gtag('event','outbound_click',{url:a.href});});
+});
+(function(){
+  var p=new URLSearchParams(location.search);
+  var ip=p.get('ip'),also=p.get('also'),goal=p.get('goal');
+  if(ip!==null&&['0','1','2'].indexOf(ip)>=0){
+    state.ip=parseInt(ip,10);
+    document.querySelectorAll('.q[data-q="ip"] .opt').forEach(function(b){b.classList.toggle('sel',b.dataset.v===ip)});
+  }
+  if(also!==null){
+    var set=also.split(',');
+    ['online','intro','e','f','d'].forEach(function(k){state[k]=set.indexOf(k)>=0});
+    document.querySelectorAll('.q[data-q="also"] .opt').forEach(function(b){b.classList.toggle('sel',state[b.dataset.v])});
+  }
+  if(goal&&['d2027','dlater','agegroup'].indexOf(goal)>=0){
+    state.goal=goal;
+    document.querySelectorAll('.q[data-q="goal"] .opt').forEach(function(b){b.classList.toggle('sel',b.dataset.v===goal)});
+  }
+  showResult();
+})();
+</script>
+</body>
+</html>

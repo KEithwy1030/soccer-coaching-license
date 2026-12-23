@@ -15,4 +15,5 @@
 ## Pages
 - [Pathway guide and license finder](https://soccer-coaching-license-two.vercel.app/)
 - [USSF D License cost](https://soccer-coaching-license-two.vercel.app/ussf-d-license-cost.html): published host fees about $300-$550 (Ohio $400, Connecticut $475-$550, NY State West $375), roughly $495-$745 total from zero including prerequisite Grassroots courses.
+- [2027 transition & D eligibility checker](https://soccer-coaching-license-two.vercel.app/grassroots-2027-transition-checker.html): Grassroots courses end Dec 31, 2026; Player Development Courses (U6/U8, U10/U12, U14/U16) start Jan 1, 2027. Five transition scenarios: already D-eligible = nothing extra (recognized through Dec 31, 2031); in-person Grassroots or E License = all three online Player Development modules; online-only Grassroots or F License = one full Player Development Course plus the other two online modules. Sources: U.S. Soccer Help Center; Ohio Soccer Association (Dec 16, 2026).
 - [Privacy](https://soccer-coaching-license-two.vercel.app/privacy.html)
