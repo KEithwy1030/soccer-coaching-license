@@ -14,6 +14,7 @@
 
 ## Pages
 - [Pathway guide and license finder](https://soccer-coaching-license-two.vercel.app/)
+- [Grassroots license cost](https://soccer-coaching-license-two.vercel.app/grassroots-license-cost.html): Introduction free; Grassroots course $25 online (NJYS, Dec 2026), $25 member / $80 non-member (Massachusetts), $25-$100 in person by format (North Texas); D prerequisites total $75-$205 at published fees.
 - [USSF D License cost](https://soccer-coaching-license-two.vercel.app/ussf-d-license-cost.html): published host fees about $300-$550 (Ohio $400, Connecticut $475-$550, NY State West $375), roughly $495-$745 total from zero including prerequisite Grassroots courses.
 - [USSF C License cost](https://soccer-coaching-license-two.vercel.app/ussf-c-license-cost.html): published host fees about $1,300-$1,950 (Ohio $1,300, Cal South $1,695 commuter / $1,950 residential); prerequisites D held 6+ months, age 18+, 11v11 (U13+) team; roughly $1,795-$2,695 total from zero including Grassroots prerequisites and the D License.
 - [USSF B License cost](https://soccer-coaching-license-two.vercel.app/ussf-b-license-cost.html): named published 2026 host fees $2,900-$3,695 (NJYS x WAGS $2,900, Cal North $3,695); prerequisites C held 12+ months, 3+ years experience, age 18+, team training 3x/week; about 6 months, 120 educational hours; roughly $4,695-$6,390 total from zero including Grassroots, D and C. Jill Ellis Scholarship covers 50% of B tuition for female candidates.
